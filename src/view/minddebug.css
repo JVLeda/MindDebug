@@ -1,35 +1,47 @@
-/* Tema do MindDebug: "Command Center Academico" (paleta do guia visual do plano).
+/* Tema do MindDebug com a paleta oficial do guia de identidade visual (docs/identidade-visual):
+   azul-marinho #112238, verde-biblioteca #1D6A6E, verde-agua #5EEAD4 (so no escuro), carmim #B9382C,
+   papel pergaminho #F9F7F2 e grafite #424B57.
    As cores ficam em variaveis no .root; a classe .tema-escuro redefine as variaveis e o tema escuro vale para a tela inteira. */
 
 .root {
-    cor-fundo: #f1f5f8;
+    cor-fundo: #f9f7f2;
     cor-superficie: white;
-    cor-texto: #102a43;
-    cor-texto-secundario: #647687;
-    cor-borda: #e1e9ef;
-    cor-borda-forte: #c8d6e1;
-    cor-hover: #f1f5f8;
-    cor-destaque-texto: #0f766e;
-    cor-perfil-fundo: #e6f7f5;
-    cor-menu: #102a43;
-    cor-menu-hover: #16324a;
-    cor-menu-ativo: #1c4764;
-    cor-menu-texto: #d9e6ef;
-    cor-secao-menu: #8fb3cc;
-    cor-entrada-fundo: #102a43;
-    cor-sucesso-fundo: #e7f6ee;
-    cor-sucesso-texto: #1e6b46;
-    cor-erro-fundo: #fdecec;
-    cor-erro-texto: #a12b2b;
+    cor-texto: #112238;
+    cor-texto-secundario: #424b57;
+    cor-borda: #e7e2d7;
+    cor-borda-forte: #cfc8b8;
+    cor-hover: #f1ede4;
+    cor-destaque-texto: #1d6a6e;
+    cor-perfil-fundo: #e3efef;
+    cor-menu: #112238;
+    cor-menu-hover: #1a3050;
+    cor-menu-ativo: #223b5e;
+    cor-menu-texto: #d9e1ea;
+    cor-secao-menu: #8fa3ba;
+    cor-entrada-fundo: #112238;
+    cor-sucesso-fundo: #e5f2ee;
+    cor-sucesso-texto: #1d6a4a;
+    cor-erro-fundo: #fbeceb;
+    cor-erro-texto: #b9382c;
     cor-aviso-fundo: #fff8e8;
     cor-aviso-texto: #8a5300;
     cor-icone-tema: #b45309;
-    cor-foco: #0f766e;
-    cor-sombra: rgba(16, 42, 67, 0.08);
-    cor-situacao-critico: #b42318;
+    cor-foco: #1d6a6e;
+    cor-sombra: rgba(17, 34, 56, 0.08);
+    cor-situacao-critico: #b9382c;
     cor-situacao-regular: #8a5300;
-    cor-situacao-satisfatorio: #1e6b46;
-    cor-situacao-sem-dados: #647687;
+    cor-situacao-satisfatorio: #1d6a4a;
+    cor-situacao-sem-dados: #6b7480;
+    cor-botao-principal: #1d6a6e;
+    cor-botao-principal-hover: #17585b;
+    cor-botao-perigo: #b9382c;
+    cor-botao-perigo-hover: #9a2e24;
+    cor-indicador-menu: #5eead4;
+
+    /* Foco e selecao do JavaFX no verde-biblioteca, no lugar do azul padrao. */
+    -fx-accent: #1d6a6e;
+    -fx-focus-color: #1d6a6e;
+    -fx-faint-focus-color: rgba(29, 106, 110, 0.13);
 
     -fx-font-size: 13px;
     -fx-text-fill: cor-texto;
@@ -37,46 +49,51 @@
 }
 
 .root.tema-escuro {
-    cor-fundo: #0e1a24;
-    cor-superficie: #16232f;
-    cor-texto: #e3ebf2;
-    cor-texto-secundario: #9db1c2;
-    cor-borda: #263a4c;
-    cor-borda-forte: #35506a;
-    cor-hover: #1d2f3e;
+    cor-fundo: #0b1727;
+    cor-superficie: #112238;
+    cor-texto: #e8edf3;
+    cor-texto-secundario: #a9b6c6;
+    cor-borda: #22385a;
+    cor-borda-forte: #2f4b72;
+    cor-hover: #1a3050;
     cor-destaque-texto: #5eead4;
-    cor-perfil-fundo: #133b3a;
-    cor-menu: #0a141d;
-    cor-menu-hover: #142636;
-    cor-menu-ativo: #1b3a52;
-    cor-menu-texto: #c9d8e4;
-    cor-secao-menu: #7f9db4;
-    cor-entrada-fundo: #0a141d;
+    cor-perfil-fundo: #123c46;
+    cor-menu: #08111d;
+    cor-menu-hover: #14263f;
+    cor-menu-ativo: #1c3556;
+    cor-menu-texto: #c9d5e2;
+    cor-secao-menu: #7f95ae;
+    cor-entrada-fundo: #08111d;
     cor-sucesso-fundo: #12382a;
     cor-sucesso-texto: #8fe3b8;
-    cor-erro-fundo: #4a1d1d;
-    cor-erro-texto: #ffb3b3;
+    cor-erro-fundo: #4a1d1a;
+    cor-erro-texto: #ffb4aa;
     cor-aviso-fundo: #3b2c0e;
     cor-aviso-texto: #f6c86a;
     cor-icone-tema: #f6d58b;
     cor-foco: #5eead4;
     cor-sombra: rgba(0, 0, 0, 0.35);
-    cor-situacao-critico: #ff8a80;
+    cor-situacao-critico: #ff8a7a;
     cor-situacao-regular: #f6c86a;
     cor-situacao-satisfatorio: #8fe3b8;
-    cor-situacao-sem-dados: #9db1c2;
+    cor-situacao-sem-dados: #a9b6c6;
+    cor-botao-principal: #1d6a6e;
+    cor-botao-principal-hover: #24807f;
+    cor-botao-perigo: #b9382c;
+    cor-botao-perigo-hover: #cc4436;
+    cor-indicador-menu: #5eead4;
 
     /* Cores base do JavaFX: campos, tabelas, listas e textos padrao seguem o tema. */
-    -fx-base: #1f3040;
-    -fx-background: #0e1a24;
-    -fx-control-inner-background: #16232f;
-    -fx-control-inner-background-alt: #1a2936;
-    -fx-accent: #0f766e;
+    -fx-base: #1b3050;
+    -fx-background: #0b1727;
+    -fx-control-inner-background: #112238;
+    -fx-control-inner-background-alt: #15294a;
+    -fx-accent: #1d6a6e;
     -fx-focus-color: #5eead4;
     -fx-faint-focus-color: rgba(94, 234, 212, 0.13);
-    -fx-selection-bar-non-focused: #24394c;
-    -fx-text-box-border: #35506a;
-    -fx-box-border: #35506a;
+    -fx-selection-bar-non-focused: #22385a;
+    -fx-text-box-border: #2f4b72;
+    -fx-box-border: #2f4b72;
 }
 
 /* No escuro, o texto de exemplo dos campos precisa de mais contraste que o padrao do JavaFX. */
@@ -184,10 +201,7 @@
 }
 
 .logo-menu {
-    -fx-text-fill: white;
-    -fx-font-size: 22px;
-    -fx-font-weight: bold;
-    -fx-padding: 0 8 16 8;
+    -fx-padding: 0 8 16 6;
 }
 
 .secao-menu {
@@ -215,7 +229,7 @@
     -fx-background-color: cor-menu-ativo;
     -fx-text-fill: white;
     -fx-font-weight: bold;
-    -fx-border-color: transparent transparent transparent #21c7b7;
+    -fx-border-color: transparent transparent transparent cor-indicador-menu;
     -fx-border-width: 0 0 0 3;
 }
 
@@ -281,25 +295,25 @@
 /* ---------- Botoes e campos ---------- */
 
 .button.botao-principal {
-    -fx-background-color: #21c7b7;
-    -fx-border-color: #21c7b7;
+    -fx-background-color: cor-botao-principal;
+    -fx-border-color: cor-botao-principal;
     -fx-text-fill: white;
     -fx-font-weight: bold;
 }
 
 .button.botao-principal:hover {
-    -fx-background-color: #0f9f8f;
+    -fx-background-color: cor-botao-principal-hover;
 }
 
 .button.botao-perigo {
-    -fx-background-color: #d64545;
-    -fx-border-color: #d64545;
+    -fx-background-color: cor-botao-perigo;
+    -fx-border-color: cor-botao-perigo;
     -fx-text-fill: white;
     -fx-font-weight: bold;
 }
 
 .button.botao-perigo:hover {
-    -fx-background-color: #b83232;
+    -fx-background-color: cor-botao-perigo-hover;
 }
 
 .button.botao-cabecalho {
@@ -432,18 +446,18 @@
 
 /* ---------- Status das aulas: cor fixa, sempre com o nome do status ---------- */
 
-.chart-bar.default-color0 { -fx-bar-fill: #21c7b7; }
+.chart-bar.default-color0 { -fx-bar-fill: #1d6a6e; }
 
-.chart-bar.status-critico { -fx-bar-fill: #d64545; }
+.chart-bar.status-critico { -fx-bar-fill: #b9382c; }
 .chart-bar.status-regular { -fx-bar-fill: #e0a31f; }
 .chart-bar.status-satisfatorio { -fx-bar-fill: #2f9e6b; }
 .chart-bar.status-sem-dados { -fx-bar-fill: #9aa8b4; }
 
-.chart-pie.default-color0 { -fx-pie-color: #d64545; }
+.chart-pie.default-color0 { -fx-pie-color: #b9382c; }
 .chart-pie.default-color1 { -fx-pie-color: #e0a31f; }
 .chart-pie.default-color2 { -fx-pie-color: #2f9e6b; }
 .chart-pie.default-color3 { -fx-pie-color: #9aa8b4; }
-.pie-legend-symbol.default-color0 { -fx-background-color: #d64545; }
+.pie-legend-symbol.default-color0 { -fx-background-color: #b9382c; }
 .pie-legend-symbol.default-color1 { -fx-background-color: #e0a31f; }
 .pie-legend-symbol.default-color2 { -fx-background-color: #2f9e6b; }
 .pie-legend-symbol.default-color3 { -fx-background-color: #9aa8b4; }
@@ -455,7 +469,7 @@
     -fx-font-size: 11px;
 }
 
-.legenda-critico { -fx-background-color: #d64545; }
+.legenda-critico { -fx-background-color: #b9382c; }
 .legenda-regular { -fx-background-color: #e0a31f; }
 .legenda-satisfatorio { -fx-background-color: #2f9e6b; }
 .legenda-sem-dados { -fx-background-color: #9aa8b4; }

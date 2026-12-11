@@ -23,7 +23,7 @@ public class TelaLogin extends TelaBase {
 
     @Override
     public String getTitulo() {
-        return "Entrar no MindDebug";
+        return "Login no sistema";
     }
 
     @Override

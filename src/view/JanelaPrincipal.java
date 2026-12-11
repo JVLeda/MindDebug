@@ -8,6 +8,8 @@ import javafx.scene.Scene;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.ScrollPane;
+import javafx.scene.image.Image;
+import javafx.scene.image.ImageView;
 import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.Region;
@@ -74,6 +76,7 @@ public class JanelaPrincipal {
         temaEscuro = preferenciaTema.isTemaEscuro();
         cena = new Scene(new StackPane(), 1200, 760);
         aplicarEstilo(cena);
+        aplicarIcone(palco);
         palco.setTitle("MindDebug");
         palco.setMinWidth(980);
         palco.setMinHeight(640);
@@ -83,6 +86,22 @@ public class JanelaPrincipal {
     // Caminho do CSS dentro das classes compiladas (o IntelliJ copia o minddebug.css junto com o pacote view).
     public static void aplicarEstilo(Scene cena) {
         cena.getStylesheets().add("view/minddebug.css");
+    }
+
+    // Icone da janela e da barra de tarefas: simbolo do MindDebug sobre o azul-marinho (guia de identidade visual).
+    public static void aplicarIcone(Stage palco) {
+        palco.getIcons().add(new Image("view/imagens/icone-app-64.png"));
+        palco.getIcons().add(new Image("view/imagens/icone-app-192.png"));
+    }
+
+    // Assinatura negativa (texto claro): usada so sobre o azul-marinho, no menu lateral e no fundo das telas de entrada.
+    public static ImageView criarLogo(double largura) {
+        ImageView logo = new ImageView(new Image("view/imagens/logo-horizontal-negativo.png"));
+        logo.setFitWidth(largura);
+        logo.setPreserveRatio(true);
+        logo.setSmooth(true);
+        logo.setAccessibleText("MindDebug");
+        return logo;
     }
 
     public void mostrar() {
@@ -256,11 +275,17 @@ public class JanelaPrincipal {
         cartao.setMaxHeight(Region.USE_PREF_SIZE);
         cartao.getChildren().add(tela.montarTela());
 
+        VBox centro = new VBox(20);
+        centro.setAlignment(Pos.CENTER);
+        centro.setMaxWidth(500);
+        centro.setMaxHeight(Region.USE_PREF_SIZE);
+        centro.getChildren().addAll(criarLogo(260), cartao);
+
         StackPane fundo = new StackPane();
         fundo.getStyleClass().add("fundo-entrada");
         Button tema = criarBotaoTema();
         StackPane.setAlignment(tema, Pos.TOP_LEFT);
-        fundo.getChildren().addAll(cartao, tema);
+        fundo.getChildren().addAll(centro, tema);
         trocarRaiz(fundo);
     }
 
@@ -368,7 +393,9 @@ public class JanelaPrincipal {
         rolagemDoMenu.getStyleClass().add("rolagem-menu");
         rolagemDoMenu.setVvalue(posicao);
         layout.setLeft(rolagemDoMenu);
-        Label logo = new Label("MindDebug");
+        Label logo = new Label();
+        logo.setGraphic(criarLogo(180));
+        logo.setAccessibleText("MindDebug");
         logo.getStyleClass().add("logo-menu");
         menu.getChildren().add(logo);
 

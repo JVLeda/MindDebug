@@ -45,6 +45,7 @@ public class AplicacaoMindDebug extends Application {
 
         Scene cena = new Scene(raiz, 640, 280);
         JanelaPrincipal.aplicarEstilo(cena);
+        JanelaPrincipal.aplicarIcone(palco);
         palco.setTitle("MindDebug");
         palco.setScene(cena);
         palco.show();
