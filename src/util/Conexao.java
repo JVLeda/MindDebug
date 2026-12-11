@@ -6,10 +6,10 @@ import java.sql.SQLException;
 
 public class Conexao {
     public static final String HOST = "localhost";
-    public static final String PORTA = "3307";
+    public static final String PORTA = "3306";
     public static final String BANCO = "minddebug";
-    public static final String USUARIO = "root";
-    public static final String SENHA = "Leda123";
+    public static final String USUARIO = "minddebug";
+    public static final String SENHA = "minddebug";
 
     public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(getUrl(), USUARIO, SENHA);
