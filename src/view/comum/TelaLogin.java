@@ -28,7 +28,7 @@ public class TelaLogin extends TelaBase {
 
     @Override
     protected Node montarConteudo() {
-        Label apresentacao = new Label("Feedback de entendimento, monitoria e simulados ENADE das disciplinas.");
+        Label apresentacao = new Label("Entre com seu usuario e senha.");
         apresentacao.getStyleClass().add("texto-secundario");
         apresentacao.setWrapText(true);
 
@@ -54,12 +54,8 @@ public class TelaLogin extends TelaBase {
         HBox outrasOpcoes = new HBox(8);
         outrasOpcoes.getChildren().addAll(cadastro, esqueci);
 
-        Label acessos = new Label("Acessos de demonstracao (senha 1234): admin, prof, monitor e 2026001.");
-        acessos.getStyleClass().add("texto-secundario");
-        acessos.setWrapText(true);
-
         VBox conteudo = new VBox(16);
-        conteudo.getChildren().addAll(apresentacao, formulario, outrasOpcoes, acessos);
+        conteudo.getChildren().addAll(apresentacao, formulario, outrasOpcoes);
         return conteudo;
     }
 
