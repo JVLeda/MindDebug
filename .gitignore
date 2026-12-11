@@ -1,0 +1,12 @@
+# Compilacao do IntelliJ
+out/
+*.class
+
+# Configuracoes pessoais do IntelliJ (cada um tem a sua)
+.idea/workspace.xml
+.idea/scopes/
+.idea/.name
+.idea/vcs.xml
+
+# Preferencia de tema gravada pelo sistema ao rodar
+minddebug-tema.txt
