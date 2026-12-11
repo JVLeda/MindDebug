@@ -1,0 +1,472 @@
+/* Tema do MindDebug: "Command Center Academico" (paleta do guia visual do plano).
+   As cores ficam em variaveis no .root; a classe .tema-escuro redefine as variaveis e o tema escuro vale para a tela inteira. */
+
+.root {
+    cor-fundo: #f1f5f8;
+    cor-superficie: white;
+    cor-texto: #102a43;
+    cor-texto-secundario: #647687;
+    cor-borda: #e1e9ef;
+    cor-borda-forte: #c8d6e1;
+    cor-hover: #f1f5f8;
+    cor-destaque-texto: #0f766e;
+    cor-perfil-fundo: #e6f7f5;
+    cor-menu: #102a43;
+    cor-menu-hover: #16324a;
+    cor-menu-ativo: #1c4764;
+    cor-menu-texto: #d9e6ef;
+    cor-secao-menu: #8fb3cc;
+    cor-entrada-fundo: #102a43;
+    cor-sucesso-fundo: #e7f6ee;
+    cor-sucesso-texto: #1e6b46;
+    cor-erro-fundo: #fdecec;
+    cor-erro-texto: #a12b2b;
+    cor-aviso-fundo: #fff8e8;
+    cor-aviso-texto: #8a5300;
+    cor-icone-tema: #b45309;
+    cor-foco: #0f766e;
+    cor-sombra: rgba(16, 42, 67, 0.08);
+    cor-situacao-critico: #b42318;
+    cor-situacao-regular: #8a5300;
+    cor-situacao-satisfatorio: #1e6b46;
+    cor-situacao-sem-dados: #647687;
+
+    -fx-font-size: 13px;
+    -fx-text-fill: cor-texto;
+    -fx-background-color: cor-fundo;
+}
+
+.root.tema-escuro {
+    cor-fundo: #0e1a24;
+    cor-superficie: #16232f;
+    cor-texto: #e3ebf2;
+    cor-texto-secundario: #9db1c2;
+    cor-borda: #263a4c;
+    cor-borda-forte: #35506a;
+    cor-hover: #1d2f3e;
+    cor-destaque-texto: #5eead4;
+    cor-perfil-fundo: #133b3a;
+    cor-menu: #0a141d;
+    cor-menu-hover: #142636;
+    cor-menu-ativo: #1b3a52;
+    cor-menu-texto: #c9d8e4;
+    cor-secao-menu: #7f9db4;
+    cor-entrada-fundo: #0a141d;
+    cor-sucesso-fundo: #12382a;
+    cor-sucesso-texto: #8fe3b8;
+    cor-erro-fundo: #4a1d1d;
+    cor-erro-texto: #ffb3b3;
+    cor-aviso-fundo: #3b2c0e;
+    cor-aviso-texto: #f6c86a;
+    cor-icone-tema: #f6d58b;
+    cor-foco: #5eead4;
+    cor-sombra: rgba(0, 0, 0, 0.35);
+    cor-situacao-critico: #ff8a80;
+    cor-situacao-regular: #f6c86a;
+    cor-situacao-satisfatorio: #8fe3b8;
+    cor-situacao-sem-dados: #9db1c2;
+
+    /* Cores base do JavaFX: campos, tabelas, listas e textos padrao seguem o tema. */
+    -fx-base: #1f3040;
+    -fx-background: #0e1a24;
+    -fx-control-inner-background: #16232f;
+    -fx-control-inner-background-alt: #1a2936;
+    -fx-accent: #0f766e;
+    -fx-focus-color: #5eead4;
+    -fx-faint-focus-color: rgba(94, 234, 212, 0.13);
+    -fx-selection-bar-non-focused: #24394c;
+    -fx-text-box-border: #35506a;
+    -fx-box-border: #35506a;
+}
+
+/* No escuro, o texto de exemplo dos campos precisa de mais contraste que o padrao do JavaFX. */
+.tema-escuro .text-input {
+    -fx-prompt-text-fill: cor-texto-secundario;
+}
+
+.label {
+    -fx-text-fill: cor-texto;
+}
+
+/* ---------- Botao generico (os estilos especificos abaixo o substituem) ---------- */
+
+.button {
+    -fx-background-color: cor-superficie;
+    -fx-border-color: cor-borda-forte;
+    -fx-text-fill: cor-texto;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 6 14 6 14;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: cor-hover;
+}
+
+/* Botao de tema: no canto superior esquerdo; o contorno de foco aparece ao navegar pelo teclado. */
+.button.botao-tema {
+    -fx-text-fill: cor-icone-tema;
+    -fx-font-size: 16px;
+    -fx-padding: 2 9 2 9;
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+}
+
+.button.botao-tema:focused {
+    -fx-border-color: cor-foco;
+    -fx-border-width: 2;
+}
+
+.fundo-entrada > .button.botao-tema {
+    -fx-translate-x: 4;
+    -fx-translate-y: 4;
+}
+
+/* ---------- Telas de entrada (login, cadastro, primeira troca de senha) ---------- */
+
+.fundo-entrada {
+    -fx-background-color: cor-entrada-fundo;
+    -fx-padding: 24;
+}
+
+.cartao-entrada {
+    -fx-padding: 6;
+    -fx-background-color: cor-superficie;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 18, 0, 0, 4);
+}
+
+.cartao-entrada .rolagem-tela,
+.cartao-entrada .rolagem-tela > .viewport,
+.cartao-entrada .tela {
+    -fx-background-color: cor-superficie;
+    -fx-background: cor-superficie;
+}
+
+/* ---------- Cabecalho e menu lateral ---------- */
+
+.cabecalho {
+    -fx-background-color: cor-superficie;
+    -fx-padding: 14 24 14 24;
+    -fx-border-color: transparent transparent cor-borda transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.saudacao {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.disciplina-aberta {
+    -fx-text-fill: cor-destaque-texto;
+}
+
+.perfil {
+    -fx-background-color: cor-perfil-fundo;
+    -fx-text-fill: cor-destaque-texto;
+    -fx-background-radius: 12;
+    -fx-padding: 4 10 4 10;
+}
+
+.menu-lateral {
+    -fx-background-color: cor-menu;
+    -fx-padding: 20 12 20 12;
+    -fx-spacing: 4;
+    -fx-pref-width: 230;
+}
+
+.rolagem-menu,
+.rolagem-menu > .viewport {
+    -fx-background-color: cor-menu;
+    -fx-background: cor-menu;
+    -fx-border-color: transparent;
+}
+
+.logo-menu {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 8 16 8;
+}
+
+.secao-menu {
+    -fx-text-fill: cor-secao-menu;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 14 8 4 8;
+}
+
+.button.item-menu {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: cor-menu-texto;
+    -fx-alignment: center-left;
+    -fx-padding: 8 10 8 10;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.button.item-menu:hover {
+    -fx-background-color: cor-menu-hover;
+}
+
+.button.item-menu-ativo {
+    -fx-background-color: cor-menu-ativo;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-color: transparent transparent transparent #21c7b7;
+    -fx-border-width: 0 0 0 3;
+}
+
+/* ---------- Area de conteudo ---------- */
+
+.rolagem-tela,
+.rolagem-tela > .viewport {
+    -fx-background-color: cor-fundo;
+    -fx-background: cor-fundo;
+}
+
+.tela {
+    -fx-padding: 24;
+    -fx-spacing: 16;
+}
+
+.titulo-tela {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.texto-secundario {
+    -fx-text-fill: cor-texto-secundario;
+}
+
+.cartao {
+    -fx-background-color: cor-superficie;
+    -fx-background-radius: 8;
+    -fx-border-color: cor-borda;
+    -fx-border-radius: 8;
+    -fx-padding: 16;
+    -fx-spacing: 12;
+    -fx-effect: dropshadow(gaussian, cor-sombra, 8, 0, 0, 2);
+}
+
+.titulo-cartao {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.rotulo {
+    -fx-text-fill: cor-texto-secundario;
+}
+
+/* ---------- Indicadores ---------- */
+
+.indicador {
+    -fx-background-color: cor-superficie;
+    -fx-background-radius: 8;
+    -fx-border-color: cor-borda;
+    -fx-border-radius: 8;
+    -fx-padding: 12 16 12 16;
+    -fx-spacing: 4;
+    -fx-pref-width: 170;
+}
+
+.valor-indicador {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: cor-destaque-texto;
+}
+
+/* ---------- Botoes e campos ---------- */
+
+.button.botao-principal {
+    -fx-background-color: #21c7b7;
+    -fx-border-color: #21c7b7;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.button.botao-principal:hover {
+    -fx-background-color: #0f9f8f;
+}
+
+.button.botao-perigo {
+    -fx-background-color: #d64545;
+    -fx-border-color: #d64545;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.button.botao-perigo:hover {
+    -fx-background-color: #b83232;
+}
+
+.button.botao-cabecalho {
+    -fx-padding: 4 12 4 12;
+}
+
+.text-field, .password-field, .text-area, .combo-box {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+}
+
+/* ---------- Mensagens ---------- */
+
+.mensagem-sucesso {
+    -fx-background-color: cor-sucesso-fundo;
+    -fx-text-fill: cor-sucesso-texto;
+    -fx-padding: 10 14 10 14;
+    -fx-background-radius: 6;
+}
+
+.mensagem-erro {
+    -fx-background-color: cor-erro-fundo;
+    -fx-text-fill: cor-erro-texto;
+    -fx-padding: 10 14 10 14;
+    -fx-background-radius: 6;
+}
+
+.mensagem-aviso {
+    -fx-background-color: cor-aviso-fundo;
+    -fx-text-fill: cor-aviso-texto;
+    -fx-padding: 10 14 10 14;
+    -fx-background-radius: 6;
+}
+
+.caixa-confirmacao {
+    -fx-background-color: cor-aviso-fundo;
+    -fx-border-color: #d97706;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 10 14 10 14;
+    -fx-alignment: center-left;
+}
+
+/* ---------- Graficos: fundo, grade e eixos seguem o tema ---------- */
+
+.chart-plot-background {
+    -fx-background-color: cor-superficie;
+}
+
+.chart-vertical-grid-lines,
+.chart-horizontal-grid-lines {
+    -fx-stroke: cor-borda;
+}
+
+.axis {
+    -fx-tick-label-fill: cor-texto-secundario;
+}
+
+.axis-label,
+.chart-legend-item {
+    -fx-text-fill: cor-texto;
+}
+
+.chart-legend {
+    -fx-background-color: cor-superficie;
+    -fx-padding: 6 10 6 10;
+}
+
+.pie-chart {
+    -fx-padding: 4;
+}
+
+/* ---------- Planejamento de aulas ---------- */
+
+/* Simbolo do botao "Nova aula": o "+" gira 45 graus e vira "x" enquanto o formulario esta aberto.
+   A transicao e feita so em CSS (recurso do JavaFX 23 ou mais novo); excecao registrada em LIMITES_DE_CONTEUDO. */
+.icone-alternar {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    transition: -fx-rotate 0.25s ease;
+}
+
+.icone-alternar.aberto {
+    -fx-rotate: 45;
+}
+
+.icone-botao {
+    -fx-text-fill: inherit;
+}
+
+.painel-formulario {
+    -fx-background-color: cor-fundo;
+    -fx-border-color: cor-borda;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 14;
+}
+
+.titulo-formulario {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.button.botao-texto {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: cor-texto-secundario;
+}
+
+.button.botao-texto:hover {
+    -fx-text-fill: cor-texto;
+    -fx-underline: true;
+}
+
+.button.botao-perigo-contorno {
+    -fx-background-color: transparent;
+    -fx-border-color: cor-situacao-critico;
+    -fx-text-fill: cor-situacao-critico;
+}
+
+.button.botao-perigo-contorno:hover {
+    -fx-background-color: cor-erro-fundo;
+}
+
+.table-cell.situacao-critico { -fx-text-fill: cor-situacao-critico; }
+.table-cell.situacao-regular { -fx-text-fill: cor-situacao-regular; }
+.table-cell.situacao-satisfatorio { -fx-text-fill: cor-situacao-satisfatorio; }
+.table-cell.situacao-sem-dados { -fx-text-fill: cor-situacao-sem-dados; }
+
+/* ---------- Status das aulas: cor fixa, sempre com o nome do status ---------- */
+
+.chart-bar.default-color0 { -fx-bar-fill: #21c7b7; }
+
+.chart-bar.status-critico { -fx-bar-fill: #d64545; }
+.chart-bar.status-regular { -fx-bar-fill: #e0a31f; }
+.chart-bar.status-satisfatorio { -fx-bar-fill: #2f9e6b; }
+.chart-bar.status-sem-dados { -fx-bar-fill: #9aa8b4; }
+
+.chart-pie.default-color0 { -fx-pie-color: #d64545; }
+.chart-pie.default-color1 { -fx-pie-color: #e0a31f; }
+.chart-pie.default-color2 { -fx-pie-color: #2f9e6b; }
+.chart-pie.default-color3 { -fx-pie-color: #9aa8b4; }
+.pie-legend-symbol.default-color0 { -fx-background-color: #d64545; }
+.pie-legend-symbol.default-color1 { -fx-background-color: #e0a31f; }
+.pie-legend-symbol.default-color2 { -fx-background-color: #2f9e6b; }
+.pie-legend-symbol.default-color3 { -fx-background-color: #9aa8b4; }
+
+.legenda {
+    -fx-padding: 2 8 2 8;
+    -fx-background-radius: 4;
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+}
+
+.legenda-critico { -fx-background-color: #d64545; }
+.legenda-regular { -fx-background-color: #e0a31f; }
+.legenda-satisfatorio { -fx-background-color: #2f9e6b; }
+.legenda-sem-dados { -fx-background-color: #9aa8b4; }
+
+/* ---------- Simulado ENADE ---------- */
+
+.alternativa {
+    -fx-alignment: center-left;
+    -fx-pref-width: 520;
+}
+
+.enunciado {
+    -fx-font-size: 15px;
+}
